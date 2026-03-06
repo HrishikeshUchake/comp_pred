@@ -1,0 +1,38 @@
+constant
+constant
+constant
+constant
+constant
+constant
+n^(1) + p^(2/3) * log2(p)^(1) * n^(1)
+constant
+constant
+log2(p)^(1)
+p^(1)
+p^(4/5)
+n^(1) + p^(1) * n^(1)
+constant
+n^(1) + p^(1) * n^(1)
+p^(1) * n^(1)
+constant
+n^(1) + p^(1) * log2(p)^(2) * n^(1)
+p^(1) * n^(1)
+p^(1)
+n^(1) + p^(1) * n^(1)
+p^(1) * n^(1)
+constant
+n^(1) + p^(1) * n^(1)
+p^(1) * n^(1)
+p^(1)
+n^(1) + p^(1) * n^(1)
+p^(1) * n^(1)
+constant
+n^(1) + p^(1) * n^(1)
+p^(1) * n^(1)
+p^(1)
+n^(1) + p^(1) * n^(1)
+p^(1) * n^(1)
+p^(1) * n^(1)
+n^(1)
+constant
+n^(4/5) + log2(p)^(1) * n^(4/5)

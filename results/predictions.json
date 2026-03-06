@@ -1,0 +1,1532 @@
+[
+  {
+    "index": 0,
+    "call_path": "bg_code_1",
+    "original_complexity": "constant",
+    "predicted_complexity": "constant",
+    "explanation": "[bg_code_1] Function `bg_code_1` not found; treated as const.",
+    "per_step": [
+      {
+        "level": 0,
+        "function": "bg_code_1",
+        "detail": "full_function",
+        "multiplier": "const",
+        "callee_complexity": "const",
+        "combined": "constant",
+        "explanation": "Function `bg_code_1` not found; treated as const."
+      }
+    ]
+  },
+  {
+    "index": 1,
+    "call_path": "bg_code_1->main",
+    "original_complexity": "constant",
+    "predicted_complexity": "constant",
+    "explanation": "[main] The main function only contains a fixed number of MPI calls and a single loop to parse command line arguments. The complexity of the loop is O(1) as it iterates a fixed number of times. The complexity of the MPI calls is also O(1). Therefore, the overall complexity of the main function is constant. | [bg_code_1] Function not found; treated as const wrapper (no additional multiplier).",
+    "per_step": [
+      {
+        "level": 1,
+        "function": "main",
+        "detail": "full_function",
+        "multiplier": "const",
+        "callee_complexity": "const",
+        "combined": "constant",
+        "explanation": "The main function only contains a fixed number of MPI calls and a single loop to parse command line arguments. The complexity of the loop is O(1) as it iterates a fixed number of times. The complexity of the MPI calls is also O(1). Therefore, the overall complexity of the main function is constant."
+      },
+      {
+        "level": 0,
+        "function": "bg_code_1",
+        "detail": "missing_function(bg_code_1)",
+        "multiplier": "const",
+        "callee_complexity": "constant",
+        "combined": "constant",
+        "explanation": "Caller function not found; cannot locate callsite; treated as const wrapper."
+      }
+    ]
+  },
+  {
+    "index": 2,
+    "call_path": "bg_code_1->main->MPI_Init",
+    "original_complexity": "constant",
+    "predicted_complexity": "constant",
+    "explanation": "[MPI_Init] Function `MPI_Init` not found; treated as const. | [main] Call to `MPI_Init` not inside loops; complexity unchanged. | [bg_code_1] Function not found; treated as const wrapper (no additional multiplier).",
+    "per_step": [
+      {
+        "level": 2,
+        "function": "MPI_Init",
+        "detail": "full_function",
+        "multiplier": "const",
+        "callee_complexity": "const",
+        "combined": "constant",
+        "explanation": "Function `MPI_Init` not found; treated as const."
+      },
+      {
+        "level": 1,
+        "function": "main",
+        "detail": "call_not_in_loop(main->MPI_Init)",
+        "multiplier": "const",
+        "callee_complexity": "constant",
+        "combined": "constant",
+        "explanation": "Callsite not enclosed by loops; rule says do not multiply."
+      },
+      {
+        "level": 0,
+        "function": "bg_code_1",
+        "detail": "missing_function(bg_code_1)",
+        "multiplier": "const",
+        "callee_complexity": "constant",
+        "combined": "constant",
+        "explanation": "Caller function not found; cannot locate callsite; treated as const wrapper."
+      }
+    ]
+  },
+  {
+    "index": 3,
+    "call_path": "bg_code_1->main->MPI_Comm_rank",
+    "original_complexity": "constant",
+    "predicted_complexity": "constant",
+    "explanation": "[MPI_Comm_rank] Function `MPI_Comm_rank` not found; treated as const. | [main] Call to `MPI_Comm_rank` not inside loops; complexity unchanged. | [bg_code_1] Function not found; treated as const wrapper (no additional multiplier).",
+    "per_step": [
+      {
+        "level": 2,
+        "function": "MPI_Comm_rank",
+        "detail": "full_function",
+        "multiplier": "const",
+        "callee_complexity": "const",
+        "combined": "constant",
+        "explanation": "Function `MPI_Comm_rank` not found; treated as const."
+      },
+      {
+        "level": 1,
+        "function": "main",
+        "detail": "call_not_in_loop(main->MPI_Comm_rank)",
+        "multiplier": "const",
+        "callee_complexity": "constant",
+        "combined": "constant",
+        "explanation": "Callsite not enclosed by loops; rule says do not multiply."
+      },
+      {
+        "level": 0,
+        "function": "bg_code_1",
+        "detail": "missing_function(bg_code_1)",
+        "multiplier": "const",
+        "callee_complexity": "constant",
+        "combined": "constant",
+        "explanation": "Caller function not found; cannot locate callsite; treated as const wrapper."
+      }
+    ]
+  },
+  {
+    "index": 4,
+    "call_path": "bg_code_1->main->MPI_Comm_size",
+    "original_complexity": "constant",
+    "predicted_complexity": "constant",
+    "explanation": "[MPI_Comm_size] Function `MPI_Comm_size` not found; treated as const. | [main] Call to `MPI_Comm_size` not inside loops; complexity unchanged. | [bg_code_1] Function not found; treated as const wrapper (no additional multiplier).",
+    "per_step": [
+      {
+        "level": 2,
+        "function": "MPI_Comm_size",
+        "detail": "full_function",
+        "multiplier": "const",
+        "callee_complexity": "const",
+        "combined": "constant",
+        "explanation": "Function `MPI_Comm_size` not found; treated as const."
+      },
+      {
+        "level": 1,
+        "function": "main",
+        "detail": "call_not_in_loop(main->MPI_Comm_size)",
+        "multiplier": "const",
+        "callee_complexity": "constant",
+        "combined": "constant",
+        "explanation": "Callsite not enclosed by loops; rule says do not multiply."
+      },
+      {
+        "level": 0,
+        "function": "bg_code_1",
+        "detail": "missing_function(bg_code_1)",
+        "multiplier": "const",
+        "callee_complexity": "constant",
+        "combined": "constant",
+        "explanation": "Caller function not found; cannot locate callsite; treated as const wrapper."
+      }
+    ]
+  },
+  {
+    "index": 5,
+    "call_path": "bg_code_1->main->MPI_Bcast",
+    "original_complexity": "constant",
+    "predicted_complexity": "constant",
+    "explanation": "[MPI_Bcast] Function `MPI_Bcast` not found; treated as const. | [main] Call to `MPI_Bcast` not inside loops; complexity unchanged. | [bg_code_1] Function not found; treated as const wrapper (no additional multiplier).",
+    "per_step": [
+      {
+        "level": 2,
+        "function": "MPI_Bcast",
+        "detail": "full_function",
+        "multiplier": "const",
+        "callee_complexity": "const",
+        "combined": "constant",
+        "explanation": "Function `MPI_Bcast` not found; treated as const."
+      },
+      {
+        "level": 1,
+        "function": "main",
+        "detail": "call_not_in_loop(main->MPI_Bcast)",
+        "multiplier": "const",
+        "callee_complexity": "constant",
+        "combined": "constant",
+        "explanation": "Callsite not enclosed by loops; rule says do not multiply."
+      },
+      {
+        "level": 0,
+        "function": "bg_code_1",
+        "detail": "missing_function(bg_code_1)",
+        "multiplier": "const",
+        "callee_complexity": "constant",
+        "combined": "constant",
+        "explanation": "Caller function not found; cannot locate callsite; treated as const wrapper."
+      }
+    ]
+  },
+  {
+    "index": 6,
+    "call_path": "bg_code_1->main->func_1(int, int, int)",
+    "original_complexity": "n^(1) + p^(2/3) * log2(p)^(1) * n^(1)",
+    "predicted_complexity": "p^(1) * log2(p)^(1)",
+    "explanation": "[func_1] The function uses MPI_Bcast, MPI_Send, MPI_Recv, and MPI_Allreduce, which have time complexity of O(p) for MPI_Bcast, O(log2(p)) for MPI_Send and MPI_Recv, and O(1) for MPI_Allreduce. The dominant term is O(p). | [main] Call to `func_1` not inside loops; complexity unchanged. | [bg_code_1] Function not found; treated as const wrapper (no additional multiplier).",
+    "per_step": [
+      {
+        "level": 2,
+        "function": "func_1",
+        "detail": "full_function",
+        "multiplier": "const",
+        "callee_complexity": "const",
+        "combined": "p^(1) * log2(p)^(1)",
+        "explanation": "The function uses MPI_Bcast, MPI_Send, MPI_Recv, and MPI_Allreduce, which have time complexity of O(p) for MPI_Bcast, O(log2(p)) for MPI_Send and MPI_Recv, and O(1) for MPI_Allreduce. The dominant term is O(p)."
+      },
+      {
+        "level": 1,
+        "function": "main",
+        "detail": "call_not_in_loop(main->func_1)",
+        "multiplier": "const",
+        "callee_complexity": "p^(1) * log2(p)^(1)",
+        "combined": "p^(1) * log2(p)^(1)",
+        "explanation": "Callsite not enclosed by loops; rule says do not multiply."
+      },
+      {
+        "level": 0,
+        "function": "bg_code_1",
+        "detail": "missing_function(bg_code_1)",
+        "multiplier": "const",
+        "callee_complexity": "p^(1) * log2(p)^(1)",
+        "combined": "p^(1) * log2(p)^(1)",
+        "explanation": "Caller function not found; cannot locate callsite; treated as const wrapper."
+      }
+    ]
+  },
+  {
+    "index": 7,
+    "call_path": "bg_code_1->main->func_1(int, int, int)->MPI_Bcast",
+    "original_complexity": "constant",
+    "predicted_complexity": "constant",
+    "explanation": "[MPI_Bcast] Function `MPI_Bcast` not found; treated as const. | [func_1] Call to `MPI_Bcast` not inside loops; complexity unchanged. | [main] Call to `func_1` not inside loops; complexity unchanged. | [bg_code_1] Function not found; treated as const wrapper (no additional multiplier).",
+    "per_step": [
+      {
+        "level": 3,
+        "function": "MPI_Bcast",
+        "detail": "full_function",
+        "multiplier": "const",
+        "callee_complexity": "const",
+        "combined": "constant",
+        "explanation": "Function `MPI_Bcast` not found; treated as const."
+      },
+      {
+        "level": 2,
+        "function": "func_1",
+        "detail": "call_not_in_loop(func_1->MPI_Bcast)",
+        "multiplier": "const",
+        "callee_complexity": "constant",
+        "combined": "constant",
+        "explanation": "Callsite not enclosed by loops; rule says do not multiply."
+      },
+      {
+        "level": 1,
+        "function": "main",
+        "detail": "call_not_in_loop(main->func_1)",
+        "multiplier": "const",
+        "callee_complexity": "constant",
+        "combined": "constant",
+        "explanation": "Callsite not enclosed by loops; rule says do not multiply."
+      },
+      {
+        "level": 0,
+        "function": "bg_code_1",
+        "detail": "missing_function(bg_code_1)",
+        "multiplier": "const",
+        "callee_complexity": "constant",
+        "combined": "constant",
+        "explanation": "Caller function not found; cannot locate callsite; treated as const wrapper."
+      }
+    ]
+  },
+  {
+    "index": 8,
+    "call_path": "bg_code_1->main->func_1(int, int, int)->MPI_Send",
+    "original_complexity": "constant",
+    "predicted_complexity": "constant * constant",
+    "explanation": "[MPI_Send] Function `MPI_Send` not found; treated as const. | [func_1] multiplier=constant because The MPI_Send call is within a loop that iterates size times, making the multiplier p^(1). | [main] Call to `func_1` not inside loops; complexity unchanged. | [bg_code_1] Function not found; treated as const wrapper (no additional multiplier).",
+    "per_step": [
+      {
+        "level": 3,
+        "function": "MPI_Send",
+        "detail": "full_function",
+        "multiplier": "const",
+        "callee_complexity": "const",
+        "combined": "constant",
+        "explanation": "Function `MPI_Send` not found; treated as const."
+      },
+      {
+        "level": 2,
+        "function": "func_1",
+        "detail": "loop_multiplier(func_1->MPI_Send)",
+        "multiplier": "constant",
+        "callee_complexity": "constant * constant",
+        "combined": "constant * constant",
+        "explanation": "The MPI_Send call is within a loop that iterates size times, making the multiplier p^(1)."
+      },
+      {
+        "level": 1,
+        "function": "main",
+        "detail": "call_not_in_loop(main->func_1)",
+        "multiplier": "const",
+        "callee_complexity": "constant * constant",
+        "combined": "constant * constant",
+        "explanation": "Callsite not enclosed by loops; rule says do not multiply."
+      },
+      {
+        "level": 0,
+        "function": "bg_code_1",
+        "detail": "missing_function(bg_code_1)",
+        "multiplier": "const",
+        "callee_complexity": "constant * constant",
+        "combined": "constant * constant",
+        "explanation": "Caller function not found; cannot locate callsite; treated as const wrapper."
+      }
+    ]
+  },
+  {
+    "index": 9,
+    "call_path": "bg_code_1->main->func_1(int, int, int)->MPI_Sendrecv",
+    "original_complexity": "log2(p)^(1)",
+    "predicted_complexity": "constant",
+    "explanation": "[MPI_Sendrecv] Function `MPI_Sendrecv` not found; treated as const. | [func_1] Call to `MPI_Sendrecv` not inside loops; complexity unchanged. | [main] Call to `func_1` not inside loops; complexity unchanged. | [bg_code_1] Function not found; treated as const wrapper (no additional multiplier).",
+    "per_step": [
+      {
+        "level": 3,
+        "function": "MPI_Sendrecv",
+        "detail": "full_function",
+        "multiplier": "const",
+        "callee_complexity": "const",
+        "combined": "constant",
+        "explanation": "Function `MPI_Sendrecv` not found; treated as const."
+      },
+      {
+        "level": 2,
+        "function": "func_1",
+        "detail": "call_not_in_loop(func_1->MPI_Sendrecv)",
+        "multiplier": "const",
+        "callee_complexity": "constant",
+        "combined": "constant",
+        "explanation": "Callsite not enclosed by loops; rule says do not multiply."
+      },
+      {
+        "level": 1,
+        "function": "main",
+        "detail": "call_not_in_loop(main->func_1)",
+        "multiplier": "const",
+        "callee_complexity": "constant",
+        "combined": "constant",
+        "explanation": "Callsite not enclosed by loops; rule says do not multiply."
+      },
+      {
+        "level": 0,
+        "function": "bg_code_1",
+        "detail": "missing_function(bg_code_1)",
+        "multiplier": "const",
+        "callee_complexity": "constant",
+        "combined": "constant",
+        "explanation": "Caller function not found; cannot locate callsite; treated as const wrapper."
+      }
+    ]
+  },
+  {
+    "index": 10,
+    "call_path": "bg_code_1->main->func_1(int, int, int)->MPI_Allreduce",
+    "original_complexity": "p^(1)",
+    "predicted_complexity": "constant",
+    "explanation": "[MPI_Allreduce] Function `MPI_Allreduce` not found; treated as const. | [func_1] Call to `MPI_Allreduce` not inside loops; complexity unchanged. | [main] Call to `func_1` not inside loops; complexity unchanged. | [bg_code_1] Function not found; treated as const wrapper (no additional multiplier).",
+    "per_step": [
+      {
+        "level": 3,
+        "function": "MPI_Allreduce",
+        "detail": "full_function",
+        "multiplier": "const",
+        "callee_complexity": "const",
+        "combined": "constant",
+        "explanation": "Function `MPI_Allreduce` not found; treated as const."
+      },
+      {
+        "level": 2,
+        "function": "func_1",
+        "detail": "call_not_in_loop(func_1->MPI_Allreduce)",
+        "multiplier": "const",
+        "callee_complexity": "constant",
+        "combined": "constant",
+        "explanation": "Callsite not enclosed by loops; rule says do not multiply."
+      },
+      {
+        "level": 1,
+        "function": "main",
+        "detail": "call_not_in_loop(main->func_1)",
+        "multiplier": "const",
+        "callee_complexity": "constant",
+        "combined": "constant",
+        "explanation": "Callsite not enclosed by loops; rule says do not multiply."
+      },
+      {
+        "level": 0,
+        "function": "bg_code_1",
+        "detail": "missing_function(bg_code_1)",
+        "multiplier": "const",
+        "callee_complexity": "constant",
+        "combined": "constant",
+        "explanation": "Caller function not found; cannot locate callsite; treated as const wrapper."
+      }
+    ]
+  },
+  {
+    "index": 11,
+    "call_path": "bg_code_1->main->func_1(int, int, int)->MPI_Recv",
+    "original_complexity": "p^(4/5)",
+    "predicted_complexity": "constant",
+    "explanation": "[MPI_Recv] Function `MPI_Recv` not found; treated as const. | [func_1] Call to `MPI_Recv` not inside loops; complexity unchanged. | [main] Call to `func_1` not inside loops; complexity unchanged. | [bg_code_1] Function not found; treated as const wrapper (no additional multiplier).",
+    "per_step": [
+      {
+        "level": 3,
+        "function": "MPI_Recv",
+        "detail": "full_function",
+        "multiplier": "const",
+        "callee_complexity": "const",
+        "combined": "constant",
+        "explanation": "Function `MPI_Recv` not found; treated as const."
+      },
+      {
+        "level": 2,
+        "function": "func_1",
+        "detail": "call_not_in_loop(func_1->MPI_Recv)",
+        "multiplier": "const",
+        "callee_complexity": "constant",
+        "combined": "constant",
+        "explanation": "Callsite not enclosed by loops; rule says do not multiply."
+      },
+      {
+        "level": 1,
+        "function": "main",
+        "detail": "call_not_in_loop(main->func_1)",
+        "multiplier": "const",
+        "callee_complexity": "constant",
+        "combined": "constant",
+        "explanation": "Callsite not enclosed by loops; rule says do not multiply."
+      },
+      {
+        "level": 0,
+        "function": "bg_code_1",
+        "detail": "missing_function(bg_code_1)",
+        "multiplier": "const",
+        "callee_complexity": "constant",
+        "combined": "constant",
+        "explanation": "Caller function not found; cannot locate callsite; treated as const wrapper."
+      }
+    ]
+  },
+  {
+    "index": 12,
+    "call_path": "bg_code_1->main->func_2(int, int, int)",
+    "original_complexity": "n^(1) + p^(1) * n^(1)",
+    "predicted_complexity": "n^(1) * log2(n)^(1)",
+    "explanation": "[func_2] The function's time complexity is primarily determined by the while loop, which has a time complexity of O(log2(n)). The MPI calls do not significantly impact the overall time complexity as they are constant time operations. | [main] Call to `func_2` not inside loops; complexity unchanged. | [bg_code_1] Function not found; treated as const wrapper (no additional multiplier).",
+    "per_step": [
+      {
+        "level": 2,
+        "function": "func_2",
+        "detail": "full_function",
+        "multiplier": "const",
+        "callee_complexity": "const",
+        "combined": "n^(1) * log2(n)^(1)",
+        "explanation": "The function's time complexity is primarily determined by the while loop, which has a time complexity of O(log2(n)). The MPI calls do not significantly impact the overall time complexity as they are constant time operations."
+      },
+      {
+        "level": 1,
+        "function": "main",
+        "detail": "call_not_in_loop(main->func_2)",
+        "multiplier": "const",
+        "callee_complexity": "n^(1) * log2(n)^(1)",
+        "combined": "n^(1) * log2(n)^(1)",
+        "explanation": "Callsite not enclosed by loops; rule says do not multiply."
+      },
+      {
+        "level": 0,
+        "function": "bg_code_1",
+        "detail": "missing_function(bg_code_1)",
+        "multiplier": "const",
+        "callee_complexity": "n^(1) * log2(n)^(1)",
+        "combined": "n^(1) * log2(n)^(1)",
+        "explanation": "Caller function not found; cannot locate callsite; treated as const wrapper."
+      }
+    ]
+  },
+  {
+    "index": 13,
+    "call_path": "bg_code_1->main->func_2(int, int, int)->MPI_Bcast",
+    "original_complexity": "constant",
+    "predicted_complexity": "constant",
+    "explanation": "[MPI_Bcast] Function `MPI_Bcast` not found; treated as const. | [func_2] Call to `MPI_Bcast` not inside loops; complexity unchanged. | [main] Call to `func_2` not inside loops; complexity unchanged. | [bg_code_1] Function not found; treated as const wrapper (no additional multiplier).",
+    "per_step": [
+      {
+        "level": 3,
+        "function": "MPI_Bcast",
+        "detail": "full_function",
+        "multiplier": "const",
+        "callee_complexity": "const",
+        "combined": "constant",
+        "explanation": "Function `MPI_Bcast` not found; treated as const."
+      },
+      {
+        "level": 2,
+        "function": "func_2",
+        "detail": "call_not_in_loop(func_2->MPI_Bcast)",
+        "multiplier": "const",
+        "callee_complexity": "constant",
+        "combined": "constant",
+        "explanation": "Callsite not enclosed by loops; rule says do not multiply."
+      },
+      {
+        "level": 1,
+        "function": "main",
+        "detail": "call_not_in_loop(main->func_2)",
+        "multiplier": "const",
+        "callee_complexity": "constant",
+        "combined": "constant",
+        "explanation": "Callsite not enclosed by loops; rule says do not multiply."
+      },
+      {
+        "level": 0,
+        "function": "bg_code_1",
+        "detail": "missing_function(bg_code_1)",
+        "multiplier": "const",
+        "callee_complexity": "constant",
+        "combined": "constant",
+        "explanation": "Caller function not found; cannot locate callsite; treated as const wrapper."
+      }
+    ]
+  },
+  {
+    "index": 14,
+    "call_path": "bg_code_1->main->func_3(int, int, int)",
+    "original_complexity": "n^(1) + p^(1) * n^(1)",
+    "predicted_complexity": "n^(1) * log2(p)^(1)",
+    "explanation": "[func_3] The function creates a vector of size k and initializes it with random numbers. The time complexity of this operation is O(k). The MPI_Bcast operation has a time complexity of O(k). The loop that calculates localMin, localMax, and localSum runs for k iterations and has a time complexity of O(k). The MPI_Reduce operations have a time complexity of O(log2(p)) as they are used to reduce the values across all processes. Since n is the size of the vector, the dominant term is O(n). The presence of MPI operations does not change the overall time complexity significantly because the MPI operations are not nested within loops or recursive calls. | [main] Call to `func_3` not inside loops; complexity unchanged. | [bg_code_1] Function not found; treated as const wrapper (no additional multiplier).",
+    "per_step": [
+      {
+        "level": 2,
+        "function": "func_3",
+        "detail": "full_function",
+        "multiplier": "const",
+        "callee_complexity": "const",
+        "combined": "n^(1) * log2(p)^(1)",
+        "explanation": "The function creates a vector of size k and initializes it with random numbers. The time complexity of this operation is O(k). The MPI_Bcast operation has a time complexity of O(k). The loop that calculates localMin, localMax, and localSum runs for k iterations and has a time complexity of O(k). The MPI_Reduce operations have a time complexity of O(log2(p)) as they are used to reduce the values across all processes. Since n is the size of the vector, the dominant term is O(n). The presence of MPI operations does not change the overall time complexity significantly because the MPI operations are not nested within loops or recursive calls."
+      },
+      {
+        "level": 1,
+        "function": "main",
+        "detail": "call_not_in_loop(main->func_3)",
+        "multiplier": "const",
+        "callee_complexity": "n^(1) * log2(p)^(1)",
+        "combined": "n^(1) * log2(p)^(1)",
+        "explanation": "Callsite not enclosed by loops; rule says do not multiply."
+      },
+      {
+        "level": 0,
+        "function": "bg_code_1",
+        "detail": "missing_function(bg_code_1)",
+        "multiplier": "const",
+        "callee_complexity": "n^(1) * log2(p)^(1)",
+        "combined": "n^(1) * log2(p)^(1)",
+        "explanation": "Caller function not found; cannot locate callsite; treated as const wrapper."
+      }
+    ]
+  },
+  {
+    "index": 15,
+    "call_path": "bg_code_1->main->func_3(int, int, int)->MPI_Bcast",
+    "original_complexity": "p^(1) * n^(1)",
+    "predicted_complexity": "constant",
+    "explanation": "[MPI_Bcast] Function `MPI_Bcast` not found; treated as const. | [func_3] Call to `MPI_Bcast` not inside loops; complexity unchanged. | [main] Call to `func_3` not inside loops; complexity unchanged. | [bg_code_1] Function not found; treated as const wrapper (no additional multiplier).",
+    "per_step": [
+      {
+        "level": 3,
+        "function": "MPI_Bcast",
+        "detail": "full_function",
+        "multiplier": "const",
+        "callee_complexity": "const",
+        "combined": "constant",
+        "explanation": "Function `MPI_Bcast` not found; treated as const."
+      },
+      {
+        "level": 2,
+        "function": "func_3",
+        "detail": "call_not_in_loop(func_3->MPI_Bcast)",
+        "multiplier": "const",
+        "callee_complexity": "constant",
+        "combined": "constant",
+        "explanation": "Callsite not enclosed by loops; rule says do not multiply."
+      },
+      {
+        "level": 1,
+        "function": "main",
+        "detail": "call_not_in_loop(main->func_3)",
+        "multiplier": "const",
+        "callee_complexity": "constant",
+        "combined": "constant",
+        "explanation": "Callsite not enclosed by loops; rule says do not multiply."
+      },
+      {
+        "level": 0,
+        "function": "bg_code_1",
+        "detail": "missing_function(bg_code_1)",
+        "multiplier": "const",
+        "callee_complexity": "constant",
+        "combined": "constant",
+        "explanation": "Caller function not found; cannot locate callsite; treated as const wrapper."
+      }
+    ]
+  },
+  {
+    "index": 16,
+    "call_path": "bg_code_1->main->func_3(int, int, int)->MPI_Reduce",
+    "original_complexity": "constant",
+    "predicted_complexity": "constant",
+    "explanation": "[MPI_Reduce] Function `MPI_Reduce` not found; treated as const. | [func_3] Call to `MPI_Reduce` not inside loops; complexity unchanged. | [main] Call to `func_3` not inside loops; complexity unchanged. | [bg_code_1] Function not found; treated as const wrapper (no additional multiplier).",
+    "per_step": [
+      {
+        "level": 3,
+        "function": "MPI_Reduce",
+        "detail": "full_function",
+        "multiplier": "const",
+        "callee_complexity": "const",
+        "combined": "constant",
+        "explanation": "Function `MPI_Reduce` not found; treated as const."
+      },
+      {
+        "level": 2,
+        "function": "func_3",
+        "detail": "call_not_in_loop(func_3->MPI_Reduce)",
+        "multiplier": "const",
+        "callee_complexity": "constant",
+        "combined": "constant",
+        "explanation": "Callsite not enclosed by loops; rule says do not multiply."
+      },
+      {
+        "level": 1,
+        "function": "main",
+        "detail": "call_not_in_loop(main->func_3)",
+        "multiplier": "const",
+        "callee_complexity": "constant",
+        "combined": "constant",
+        "explanation": "Callsite not enclosed by loops; rule says do not multiply."
+      },
+      {
+        "level": 0,
+        "function": "bg_code_1",
+        "detail": "missing_function(bg_code_1)",
+        "multiplier": "const",
+        "callee_complexity": "constant",
+        "combined": "constant",
+        "explanation": "Caller function not found; cannot locate callsite; treated as const wrapper."
+      }
+    ]
+  },
+  {
+    "index": 17,
+    "call_path": "bg_code_1->main->func_4(int, int, int)",
+    "original_complexity": "n^(1) + p^(1) * log2(p)^(2) * n^(1)",
+    "predicted_complexity": "p^(1) * n^(1) * log2(n)^(1)",
+    "explanation": "[func_4] The function creates a vector of size n, generates a random number x, and broadcasts x and the vector to all processes. Each process then checks for duplicates within its portion of the vector, and performs a bitwise AND operation with x. The time complexity is primarily determined by the for loop iterating over the portion of the vector, which is O(n). The MPI calls are O(1) as they do not depend on n or p. The log2(n) term comes from the hashing within the unordered_set, which is O(log2(n)) per insertion. | [main] Call to `func_4` not inside loops; complexity unchanged. | [bg_code_1] Function not found; treated as const wrapper (no additional multiplier).",
+    "per_step": [
+      {
+        "level": 2,
+        "function": "func_4",
+        "detail": "full_function",
+        "multiplier": "const",
+        "callee_complexity": "const",
+        "combined": "p^(1) * n^(1) * log2(n)^(1)",
+        "explanation": "The function creates a vector of size n, generates a random number x, and broadcasts x and the vector to all processes. Each process then checks for duplicates within its portion of the vector, and performs a bitwise AND operation with x. The time complexity is primarily determined by the for loop iterating over the portion of the vector, which is O(n). The MPI calls are O(1) as they do not depend on n or p. The log2(n) term comes from the hashing within the unordered_set, which is O(log2(n)) per insertion."
+      },
+      {
+        "level": 1,
+        "function": "main",
+        "detail": "call_not_in_loop(main->func_4)",
+        "multiplier": "const",
+        "callee_complexity": "p^(1) * n^(1) * log2(n)^(1)",
+        "combined": "p^(1) * n^(1) * log2(n)^(1)",
+        "explanation": "Callsite not enclosed by loops; rule says do not multiply."
+      },
+      {
+        "level": 0,
+        "function": "bg_code_1",
+        "detail": "missing_function(bg_code_1)",
+        "multiplier": "const",
+        "callee_complexity": "p^(1) * n^(1) * log2(n)^(1)",
+        "combined": "p^(1) * n^(1) * log2(n)^(1)",
+        "explanation": "Caller function not found; cannot locate callsite; treated as const wrapper."
+      }
+    ]
+  },
+  {
+    "index": 18,
+    "call_path": "bg_code_1->main->func_4(int, int, int)->MPI_Bcast",
+    "original_complexity": "p^(1) * n^(1)",
+    "predicted_complexity": "constant",
+    "explanation": "[MPI_Bcast] Function `MPI_Bcast` not found; treated as const. | [func_4] Call to `MPI_Bcast` not inside loops; complexity unchanged. | [main] Call to `func_4` not inside loops; complexity unchanged. | [bg_code_1] Function not found; treated as const wrapper (no additional multiplier).",
+    "per_step": [
+      {
+        "level": 3,
+        "function": "MPI_Bcast",
+        "detail": "full_function",
+        "multiplier": "const",
+        "callee_complexity": "const",
+        "combined": "constant",
+        "explanation": "Function `MPI_Bcast` not found; treated as const."
+      },
+      {
+        "level": 2,
+        "function": "func_4",
+        "detail": "call_not_in_loop(func_4->MPI_Bcast)",
+        "multiplier": "const",
+        "callee_complexity": "constant",
+        "combined": "constant",
+        "explanation": "Callsite not enclosed by loops; rule says do not multiply."
+      },
+      {
+        "level": 1,
+        "function": "main",
+        "detail": "call_not_in_loop(main->func_4)",
+        "multiplier": "const",
+        "callee_complexity": "constant",
+        "combined": "constant",
+        "explanation": "Callsite not enclosed by loops; rule says do not multiply."
+      },
+      {
+        "level": 0,
+        "function": "bg_code_1",
+        "detail": "missing_function(bg_code_1)",
+        "multiplier": "const",
+        "callee_complexity": "constant",
+        "combined": "constant",
+        "explanation": "Caller function not found; cannot locate callsite; treated as const wrapper."
+      }
+    ]
+  },
+  {
+    "index": 19,
+    "call_path": "bg_code_1->main->func_4(int, int, int)->MPI_Allreduce",
+    "original_complexity": "p^(1)",
+    "predicted_complexity": "constant",
+    "explanation": "[MPI_Allreduce] Function `MPI_Allreduce` not found; treated as const. | [func_4] Call to `MPI_Allreduce` not inside loops; complexity unchanged. | [main] Call to `func_4` not inside loops; complexity unchanged. | [bg_code_1] Function not found; treated as const wrapper (no additional multiplier).",
+    "per_step": [
+      {
+        "level": 3,
+        "function": "MPI_Allreduce",
+        "detail": "full_function",
+        "multiplier": "const",
+        "callee_complexity": "const",
+        "combined": "constant",
+        "explanation": "Function `MPI_Allreduce` not found; treated as const."
+      },
+      {
+        "level": 2,
+        "function": "func_4",
+        "detail": "call_not_in_loop(func_4->MPI_Allreduce)",
+        "multiplier": "const",
+        "callee_complexity": "constant",
+        "combined": "constant",
+        "explanation": "Callsite not enclosed by loops; rule says do not multiply."
+      },
+      {
+        "level": 1,
+        "function": "main",
+        "detail": "call_not_in_loop(main->func_4)",
+        "multiplier": "const",
+        "callee_complexity": "constant",
+        "combined": "constant",
+        "explanation": "Callsite not enclosed by loops; rule says do not multiply."
+      },
+      {
+        "level": 0,
+        "function": "bg_code_1",
+        "detail": "missing_function(bg_code_1)",
+        "multiplier": "const",
+        "callee_complexity": "constant",
+        "combined": "constant",
+        "explanation": "Caller function not found; cannot locate callsite; treated as const wrapper."
+      }
+    ]
+  },
+  {
+    "index": 20,
+    "call_path": "bg_code_1->main->func_5(int, int, int)",
+    "original_complexity": "n^(1) + p^(1) * n^(1)",
+    "predicted_complexity": "p^(1) * n^(1) * log2(n)^(1)",
+    "explanation": "[func_5] The function creates two vectors of size n, which is O(n). The MPI_Bcast calls are O(n) and O(1) respectively. The for loop is O(n) and the while loop is O(n) in the worst case. The MPI_Reduce call is O(1). Therefore, the overall complexity is O(n). | [main] Call to `func_5` not inside loops; complexity unchanged. | [bg_code_1] Function not found; treated as const wrapper (no additional multiplier).",
+    "per_step": [
+      {
+        "level": 2,
+        "function": "func_5",
+        "detail": "full_function",
+        "multiplier": "const",
+        "callee_complexity": "const",
+        "combined": "p^(1) * n^(1) * log2(n)^(1)",
+        "explanation": "The function creates two vectors of size n, which is O(n). The MPI_Bcast calls are O(n) and O(1) respectively. The for loop is O(n) and the while loop is O(n) in the worst case. The MPI_Reduce call is O(1). Therefore, the overall complexity is O(n)."
+      },
+      {
+        "level": 1,
+        "function": "main",
+        "detail": "call_not_in_loop(main->func_5)",
+        "multiplier": "const",
+        "callee_complexity": "p^(1) * n^(1) * log2(n)^(1)",
+        "combined": "p^(1) * n^(1) * log2(n)^(1)",
+        "explanation": "Callsite not enclosed by loops; rule says do not multiply."
+      },
+      {
+        "level": 0,
+        "function": "bg_code_1",
+        "detail": "missing_function(bg_code_1)",
+        "multiplier": "const",
+        "callee_complexity": "p^(1) * n^(1) * log2(n)^(1)",
+        "combined": "p^(1) * n^(1) * log2(n)^(1)",
+        "explanation": "Caller function not found; cannot locate callsite; treated as const wrapper."
+      }
+    ]
+  },
+  {
+    "index": 21,
+    "call_path": "bg_code_1->main->func_5(int, int, int)->MPI_Bcast",
+    "original_complexity": "p^(1) * n^(1)",
+    "predicted_complexity": "constant",
+    "explanation": "[MPI_Bcast] Function `MPI_Bcast` not found; treated as const. | [func_5] Call to `MPI_Bcast` not inside loops; complexity unchanged. | [main] Call to `func_5` not inside loops; complexity unchanged. | [bg_code_1] Function not found; treated as const wrapper (no additional multiplier).",
+    "per_step": [
+      {
+        "level": 3,
+        "function": "MPI_Bcast",
+        "detail": "full_function",
+        "multiplier": "const",
+        "callee_complexity": "const",
+        "combined": "constant",
+        "explanation": "Function `MPI_Bcast` not found; treated as const."
+      },
+      {
+        "level": 2,
+        "function": "func_5",
+        "detail": "call_not_in_loop(func_5->MPI_Bcast)",
+        "multiplier": "const",
+        "callee_complexity": "constant",
+        "combined": "constant",
+        "explanation": "Callsite not enclosed by loops; rule says do not multiply."
+      },
+      {
+        "level": 1,
+        "function": "main",
+        "detail": "call_not_in_loop(main->func_5)",
+        "multiplier": "const",
+        "callee_complexity": "constant",
+        "combined": "constant",
+        "explanation": "Callsite not enclosed by loops; rule says do not multiply."
+      },
+      {
+        "level": 0,
+        "function": "bg_code_1",
+        "detail": "missing_function(bg_code_1)",
+        "multiplier": "const",
+        "callee_complexity": "constant",
+        "combined": "constant",
+        "explanation": "Caller function not found; cannot locate callsite; treated as const wrapper."
+      }
+    ]
+  },
+  {
+    "index": 22,
+    "call_path": "bg_code_1->main->func_5(int, int, int)->MPI_Reduce",
+    "original_complexity": "constant",
+    "predicted_complexity": "constant",
+    "explanation": "[MPI_Reduce] Function `MPI_Reduce` not found; treated as const. | [func_5] Call to `MPI_Reduce` not inside loops; complexity unchanged. | [main] Call to `func_5` not inside loops; complexity unchanged. | [bg_code_1] Function not found; treated as const wrapper (no additional multiplier).",
+    "per_step": [
+      {
+        "level": 3,
+        "function": "MPI_Reduce",
+        "detail": "full_function",
+        "multiplier": "const",
+        "callee_complexity": "const",
+        "combined": "constant",
+        "explanation": "Function `MPI_Reduce` not found; treated as const."
+      },
+      {
+        "level": 2,
+        "function": "func_5",
+        "detail": "call_not_in_loop(func_5->MPI_Reduce)",
+        "multiplier": "const",
+        "callee_complexity": "constant",
+        "combined": "constant",
+        "explanation": "Callsite not enclosed by loops; rule says do not multiply."
+      },
+      {
+        "level": 1,
+        "function": "main",
+        "detail": "call_not_in_loop(main->func_5)",
+        "multiplier": "const",
+        "callee_complexity": "constant",
+        "combined": "constant",
+        "explanation": "Callsite not enclosed by loops; rule says do not multiply."
+      },
+      {
+        "level": 0,
+        "function": "bg_code_1",
+        "detail": "missing_function(bg_code_1)",
+        "multiplier": "const",
+        "callee_complexity": "constant",
+        "combined": "constant",
+        "explanation": "Caller function not found; cannot locate callsite; treated as const wrapper."
+      }
+    ]
+  },
+  {
+    "index": 23,
+    "call_path": "bg_code_1->main->func_6(int, int, int)",
+    "original_complexity": "n^(1) + p^(1) * n^(1)",
+    "predicted_complexity": "p^(1) * n^(1) + log2(p)^(1)",
+    "explanation": "[func_6] The function has a linear complexity in terms of n and a constant complexity in terms of p. The MPI_Bcast, MPI_Allreduce calls have a logarithmic complexity in terms of p. The for loops iterate over n elements, hence the n^(1) term. | [main] Call to `func_6` not inside loops; complexity unchanged. | [bg_code_1] Function not found; treated as const wrapper (no additional multiplier).",
+    "per_step": [
+      {
+        "level": 2,
+        "function": "func_6",
+        "detail": "full_function",
+        "multiplier": "const",
+        "callee_complexity": "const",
+        "combined": "p^(1) * n^(1) + log2(p)^(1)",
+        "explanation": "The function has a linear complexity in terms of n and a constant complexity in terms of p. The MPI_Bcast, MPI_Allreduce calls have a logarithmic complexity in terms of p. The for loops iterate over n elements, hence the n^(1) term."
+      },
+      {
+        "level": 1,
+        "function": "main",
+        "detail": "call_not_in_loop(main->func_6)",
+        "multiplier": "const",
+        "callee_complexity": "p^(1) * n^(1) + log2(p)^(1)",
+        "combined": "p^(1) * n^(1) + log2(p)^(1)",
+        "explanation": "Callsite not enclosed by loops; rule says do not multiply."
+      },
+      {
+        "level": 0,
+        "function": "bg_code_1",
+        "detail": "missing_function(bg_code_1)",
+        "multiplier": "const",
+        "callee_complexity": "p^(1) * n^(1) + log2(p)^(1)",
+        "combined": "p^(1) * n^(1) + log2(p)^(1)",
+        "explanation": "Caller function not found; cannot locate callsite; treated as const wrapper."
+      }
+    ]
+  },
+  {
+    "index": 24,
+    "call_path": "bg_code_1->main->func_6(int, int, int)->MPI_Bcast",
+    "original_complexity": "p^(1) * n^(1)",
+    "predicted_complexity": "constant",
+    "explanation": "[MPI_Bcast] Function `MPI_Bcast` not found; treated as const. | [func_6] Call to `MPI_Bcast` not inside loops; complexity unchanged. | [main] Call to `func_6` not inside loops; complexity unchanged. | [bg_code_1] Function not found; treated as const wrapper (no additional multiplier).",
+    "per_step": [
+      {
+        "level": 3,
+        "function": "MPI_Bcast",
+        "detail": "full_function",
+        "multiplier": "const",
+        "callee_complexity": "const",
+        "combined": "constant",
+        "explanation": "Function `MPI_Bcast` not found; treated as const."
+      },
+      {
+        "level": 2,
+        "function": "func_6",
+        "detail": "call_not_in_loop(func_6->MPI_Bcast)",
+        "multiplier": "const",
+        "callee_complexity": "constant",
+        "combined": "constant",
+        "explanation": "Callsite not enclosed by loops; rule says do not multiply."
+      },
+      {
+        "level": 1,
+        "function": "main",
+        "detail": "call_not_in_loop(main->func_6)",
+        "multiplier": "const",
+        "callee_complexity": "constant",
+        "combined": "constant",
+        "explanation": "Callsite not enclosed by loops; rule says do not multiply."
+      },
+      {
+        "level": 0,
+        "function": "bg_code_1",
+        "detail": "missing_function(bg_code_1)",
+        "multiplier": "const",
+        "callee_complexity": "constant",
+        "combined": "constant",
+        "explanation": "Caller function not found; cannot locate callsite; treated as const wrapper."
+      }
+    ]
+  },
+  {
+    "index": 25,
+    "call_path": "bg_code_1->main->func_6(int, int, int)->MPI_Allreduce",
+    "original_complexity": "p^(1)",
+    "predicted_complexity": "constant",
+    "explanation": "[MPI_Allreduce] Function `MPI_Allreduce` not found; treated as const. | [func_6] Call to `MPI_Allreduce` not inside loops; complexity unchanged. | [main] Call to `func_6` not inside loops; complexity unchanged. | [bg_code_1] Function not found; treated as const wrapper (no additional multiplier).",
+    "per_step": [
+      {
+        "level": 3,
+        "function": "MPI_Allreduce",
+        "detail": "full_function",
+        "multiplier": "const",
+        "callee_complexity": "const",
+        "combined": "constant",
+        "explanation": "Function `MPI_Allreduce` not found; treated as const."
+      },
+      {
+        "level": 2,
+        "function": "func_6",
+        "detail": "call_not_in_loop(func_6->MPI_Allreduce)",
+        "multiplier": "const",
+        "callee_complexity": "constant",
+        "combined": "constant",
+        "explanation": "Callsite not enclosed by loops; rule says do not multiply."
+      },
+      {
+        "level": 1,
+        "function": "main",
+        "detail": "call_not_in_loop(main->func_6)",
+        "multiplier": "const",
+        "callee_complexity": "constant",
+        "combined": "constant",
+        "explanation": "Callsite not enclosed by loops; rule says do not multiply."
+      },
+      {
+        "level": 0,
+        "function": "bg_code_1",
+        "detail": "missing_function(bg_code_1)",
+        "multiplier": "const",
+        "callee_complexity": "constant",
+        "combined": "constant",
+        "explanation": "Caller function not found; cannot locate callsite; treated as const wrapper."
+      }
+    ]
+  },
+  {
+    "index": 26,
+    "call_path": "bg_code_1->main->func_7(int, int, int)",
+    "original_complexity": "n^(1) + p^(1) * n^(1)",
+    "predicted_complexity": "p^(1) * log2(p)^(1)",
+    "explanation": "[func_7] The function uses MPI_Bcast and MPI_Reduce, which have a time complexity of O(p) and O(log2(p)) respectively. The rest of the function is O(n) and O(1) respectively. | [main] Call to `func_7` not inside loops; complexity unchanged. | [bg_code_1] Function not found; treated as const wrapper (no additional multiplier).",
+    "per_step": [
+      {
+        "level": 2,
+        "function": "func_7",
+        "detail": "full_function",
+        "multiplier": "const",
+        "callee_complexity": "const",
+        "combined": "p^(1) * log2(p)^(1)",
+        "explanation": "The function uses MPI_Bcast and MPI_Reduce, which have a time complexity of O(p) and O(log2(p)) respectively. The rest of the function is O(n) and O(1) respectively."
+      },
+      {
+        "level": 1,
+        "function": "main",
+        "detail": "call_not_in_loop(main->func_7)",
+        "multiplier": "const",
+        "callee_complexity": "p^(1) * log2(p)^(1)",
+        "combined": "p^(1) * log2(p)^(1)",
+        "explanation": "Callsite not enclosed by loops; rule says do not multiply."
+      },
+      {
+        "level": 0,
+        "function": "bg_code_1",
+        "detail": "missing_function(bg_code_1)",
+        "multiplier": "const",
+        "callee_complexity": "p^(1) * log2(p)^(1)",
+        "combined": "p^(1) * log2(p)^(1)",
+        "explanation": "Caller function not found; cannot locate callsite; treated as const wrapper."
+      }
+    ]
+  },
+  {
+    "index": 27,
+    "call_path": "bg_code_1->main->func_7(int, int, int)->MPI_Bcast",
+    "original_complexity": "p^(1) * n^(1)",
+    "predicted_complexity": "constant",
+    "explanation": "[MPI_Bcast] Function `MPI_Bcast` not found; treated as const. | [func_7] Call to `MPI_Bcast` not inside loops; complexity unchanged. | [main] Call to `func_7` not inside loops; complexity unchanged. | [bg_code_1] Function not found; treated as const wrapper (no additional multiplier).",
+    "per_step": [
+      {
+        "level": 3,
+        "function": "MPI_Bcast",
+        "detail": "full_function",
+        "multiplier": "const",
+        "callee_complexity": "const",
+        "combined": "constant",
+        "explanation": "Function `MPI_Bcast` not found; treated as const."
+      },
+      {
+        "level": 2,
+        "function": "func_7",
+        "detail": "call_not_in_loop(func_7->MPI_Bcast)",
+        "multiplier": "const",
+        "callee_complexity": "constant",
+        "combined": "constant",
+        "explanation": "Callsite not enclosed by loops; rule says do not multiply."
+      },
+      {
+        "level": 1,
+        "function": "main",
+        "detail": "call_not_in_loop(main->func_7)",
+        "multiplier": "const",
+        "callee_complexity": "constant",
+        "combined": "constant",
+        "explanation": "Callsite not enclosed by loops; rule says do not multiply."
+      },
+      {
+        "level": 0,
+        "function": "bg_code_1",
+        "detail": "missing_function(bg_code_1)",
+        "multiplier": "const",
+        "callee_complexity": "constant",
+        "combined": "constant",
+        "explanation": "Caller function not found; cannot locate callsite; treated as const wrapper."
+      }
+    ]
+  },
+  {
+    "index": 28,
+    "call_path": "bg_code_1->main->func_7(int, int, int)->MPI_Reduce",
+    "original_complexity": "constant",
+    "predicted_complexity": "constant",
+    "explanation": "[MPI_Reduce] Function `MPI_Reduce` not found; treated as const. | [func_7] Call to `MPI_Reduce` not inside loops; complexity unchanged. | [main] Call to `func_7` not inside loops; complexity unchanged. | [bg_code_1] Function not found; treated as const wrapper (no additional multiplier).",
+    "per_step": [
+      {
+        "level": 3,
+        "function": "MPI_Reduce",
+        "detail": "full_function",
+        "multiplier": "const",
+        "callee_complexity": "const",
+        "combined": "constant",
+        "explanation": "Function `MPI_Reduce` not found; treated as const."
+      },
+      {
+        "level": 2,
+        "function": "func_7",
+        "detail": "call_not_in_loop(func_7->MPI_Reduce)",
+        "multiplier": "const",
+        "callee_complexity": "constant",
+        "combined": "constant",
+        "explanation": "Callsite not enclosed by loops; rule says do not multiply."
+      },
+      {
+        "level": 1,
+        "function": "main",
+        "detail": "call_not_in_loop(main->func_7)",
+        "multiplier": "const",
+        "callee_complexity": "constant",
+        "combined": "constant",
+        "explanation": "Callsite not enclosed by loops; rule says do not multiply."
+      },
+      {
+        "level": 0,
+        "function": "bg_code_1",
+        "detail": "missing_function(bg_code_1)",
+        "multiplier": "const",
+        "callee_complexity": "constant",
+        "combined": "constant",
+        "explanation": "Caller function not found; cannot locate callsite; treated as const wrapper."
+      }
+    ]
+  },
+  {
+    "index": 29,
+    "call_path": "bg_code_1->main->func_8(int, int, int)",
+    "original_complexity": "n^(1) + p^(1) * n^(1)",
+    "predicted_complexity": "p^(1) * n^(1) * log2(n)^(1)",
+    "explanation": "[func_8] The function has a linear time complexity with respect to n, which is the size of the string S. The string resizing operation is constant with respect to p, the number of MPI processes. The MPI_Bcast operation has a time complexity of O(n), and the MPI_Allreduce operation has a time complexity of O(1). The final loop has a time complexity of O(n). Thus, the overall time complexity is O(n). | [main] Call to `func_8` not inside loops; complexity unchanged. | [bg_code_1] Function not found; treated as const wrapper (no additional multiplier).",
+    "per_step": [
+      {
+        "level": 2,
+        "function": "func_8",
+        "detail": "full_function",
+        "multiplier": "const",
+        "callee_complexity": "const",
+        "combined": "p^(1) * n^(1) * log2(n)^(1)",
+        "explanation": "The function has a linear time complexity with respect to n, which is the size of the string S. The string resizing operation is constant with respect to p, the number of MPI processes. The MPI_Bcast operation has a time complexity of O(n), and the MPI_Allreduce operation has a time complexity of O(1). The final loop has a time complexity of O(n). Thus, the overall time complexity is O(n)."
+      },
+      {
+        "level": 1,
+        "function": "main",
+        "detail": "call_not_in_loop(main->func_8)",
+        "multiplier": "const",
+        "callee_complexity": "p^(1) * n^(1) * log2(n)^(1)",
+        "combined": "p^(1) * n^(1) * log2(n)^(1)",
+        "explanation": "Callsite not enclosed by loops; rule says do not multiply."
+      },
+      {
+        "level": 0,
+        "function": "bg_code_1",
+        "detail": "missing_function(bg_code_1)",
+        "multiplier": "const",
+        "callee_complexity": "p^(1) * n^(1) * log2(n)^(1)",
+        "combined": "p^(1) * n^(1) * log2(n)^(1)",
+        "explanation": "Caller function not found; cannot locate callsite; treated as const wrapper."
+      }
+    ]
+  },
+  {
+    "index": 30,
+    "call_path": "bg_code_1->main->func_8(int, int, int)->MPI_Bcast",
+    "original_complexity": "p^(1) * n^(1)",
+    "predicted_complexity": "constant",
+    "explanation": "[MPI_Bcast] Function `MPI_Bcast` not found; treated as const. | [func_8] Call to `MPI_Bcast` not inside loops; complexity unchanged. | [main] Call to `func_8` not inside loops; complexity unchanged. | [bg_code_1] Function not found; treated as const wrapper (no additional multiplier).",
+    "per_step": [
+      {
+        "level": 3,
+        "function": "MPI_Bcast",
+        "detail": "full_function",
+        "multiplier": "const",
+        "callee_complexity": "const",
+        "combined": "constant",
+        "explanation": "Function `MPI_Bcast` not found; treated as const."
+      },
+      {
+        "level": 2,
+        "function": "func_8",
+        "detail": "call_not_in_loop(func_8->MPI_Bcast)",
+        "multiplier": "const",
+        "callee_complexity": "constant",
+        "combined": "constant",
+        "explanation": "Callsite not enclosed by loops; rule says do not multiply."
+      },
+      {
+        "level": 1,
+        "function": "main",
+        "detail": "call_not_in_loop(main->func_8)",
+        "multiplier": "const",
+        "callee_complexity": "constant",
+        "combined": "constant",
+        "explanation": "Callsite not enclosed by loops; rule says do not multiply."
+      },
+      {
+        "level": 0,
+        "function": "bg_code_1",
+        "detail": "missing_function(bg_code_1)",
+        "multiplier": "const",
+        "callee_complexity": "constant",
+        "combined": "constant",
+        "explanation": "Caller function not found; cannot locate callsite; treated as const wrapper."
+      }
+    ]
+  },
+  {
+    "index": 31,
+    "call_path": "bg_code_1->main->func_8(int, int, int)->MPI_Allreduce",
+    "original_complexity": "p^(1)",
+    "predicted_complexity": "constant",
+    "explanation": "[MPI_Allreduce] Function `MPI_Allreduce` not found; treated as const. | [func_8] Call to `MPI_Allreduce` not inside loops; complexity unchanged. | [main] Call to `func_8` not inside loops; complexity unchanged. | [bg_code_1] Function not found; treated as const wrapper (no additional multiplier).",
+    "per_step": [
+      {
+        "level": 3,
+        "function": "MPI_Allreduce",
+        "detail": "full_function",
+        "multiplier": "const",
+        "callee_complexity": "const",
+        "combined": "constant",
+        "explanation": "Function `MPI_Allreduce` not found; treated as const."
+      },
+      {
+        "level": 2,
+        "function": "func_8",
+        "detail": "call_not_in_loop(func_8->MPI_Allreduce)",
+        "multiplier": "const",
+        "callee_complexity": "constant",
+        "combined": "constant",
+        "explanation": "Callsite not enclosed by loops; rule says do not multiply."
+      },
+      {
+        "level": 1,
+        "function": "main",
+        "detail": "call_not_in_loop(main->func_8)",
+        "multiplier": "const",
+        "callee_complexity": "constant",
+        "combined": "constant",
+        "explanation": "Callsite not enclosed by loops; rule says do not multiply."
+      },
+      {
+        "level": 0,
+        "function": "bg_code_1",
+        "detail": "missing_function(bg_code_1)",
+        "multiplier": "const",
+        "callee_complexity": "constant",
+        "combined": "constant",
+        "explanation": "Caller function not found; cannot locate callsite; treated as const wrapper."
+      }
+    ]
+  },
+  {
+    "index": 32,
+    "call_path": "bg_code_1->main->func_9(int, int, int)",
+    "original_complexity": "n^(1) + p^(1) * n^(1)",
+    "predicted_complexity": "p^(1) * n^(1) * log2(n)^(1)",
+    "explanation": "[func_9] The function has a single loop that iterates over n elements, and the time complexity of this loop is O(n). The function also contains an MPI broadcast operation, which has a time complexity of O(n). The overall complexity is dominated by the loop, so we ignore the MPI broadcast operation. | [main] Call to `func_9` not inside loops; complexity unchanged. | [bg_code_1] Function not found; treated as const wrapper (no additional multiplier).",
+    "per_step": [
+      {
+        "level": 2,
+        "function": "func_9",
+        "detail": "full_function",
+        "multiplier": "const",
+        "callee_complexity": "const",
+        "combined": "p^(1) * n^(1) * log2(n)^(1)",
+        "explanation": "The function has a single loop that iterates over n elements, and the time complexity of this loop is O(n). The function also contains an MPI broadcast operation, which has a time complexity of O(n). The overall complexity is dominated by the loop, so we ignore the MPI broadcast operation."
+      },
+      {
+        "level": 1,
+        "function": "main",
+        "detail": "call_not_in_loop(main->func_9)",
+        "multiplier": "const",
+        "callee_complexity": "p^(1) * n^(1) * log2(n)^(1)",
+        "combined": "p^(1) * n^(1) * log2(n)^(1)",
+        "explanation": "Callsite not enclosed by loops; rule says do not multiply."
+      },
+      {
+        "level": 0,
+        "function": "bg_code_1",
+        "detail": "missing_function(bg_code_1)",
+        "multiplier": "const",
+        "callee_complexity": "p^(1) * n^(1) * log2(n)^(1)",
+        "combined": "p^(1) * n^(1) * log2(n)^(1)",
+        "explanation": "Caller function not found; cannot locate callsite; treated as const wrapper."
+      }
+    ]
+  },
+  {
+    "index": 33,
+    "call_path": "bg_code_1->main->func_9(int, int, int)->MPI_Bcast",
+    "original_complexity": "p^(1) * n^(1)",
+    "predicted_complexity": "constant",
+    "explanation": "[MPI_Bcast] Function `MPI_Bcast` not found; treated as const. | [func_9] Call to `MPI_Bcast` not inside loops; complexity unchanged. | [main] Call to `func_9` not inside loops; complexity unchanged. | [bg_code_1] Function not found; treated as const wrapper (no additional multiplier).",
+    "per_step": [
+      {
+        "level": 3,
+        "function": "MPI_Bcast",
+        "detail": "full_function",
+        "multiplier": "const",
+        "callee_complexity": "const",
+        "combined": "constant",
+        "explanation": "Function `MPI_Bcast` not found; treated as const."
+      },
+      {
+        "level": 2,
+        "function": "func_9",
+        "detail": "call_not_in_loop(func_9->MPI_Bcast)",
+        "multiplier": "const",
+        "callee_complexity": "constant",
+        "combined": "constant",
+        "explanation": "Callsite not enclosed by loops; rule says do not multiply."
+      },
+      {
+        "level": 1,
+        "function": "main",
+        "detail": "call_not_in_loop(main->func_9)",
+        "multiplier": "const",
+        "callee_complexity": "constant",
+        "combined": "constant",
+        "explanation": "Callsite not enclosed by loops; rule says do not multiply."
+      },
+      {
+        "level": 0,
+        "function": "bg_code_1",
+        "detail": "missing_function(bg_code_1)",
+        "multiplier": "const",
+        "callee_complexity": "constant",
+        "combined": "constant",
+        "explanation": "Caller function not found; cannot locate callsite; treated as const wrapper."
+      }
+    ]
+  },
+  {
+    "index": 34,
+    "call_path": "bg_code_1->main->func_9(int, int, int)->MPI_Reduce",
+    "original_complexity": "p^(1) * n^(1)",
+    "predicted_complexity": "constant",
+    "explanation": "[MPI_Reduce] Function `MPI_Reduce` not found; treated as const. | [func_9] Call to `MPI_Reduce` not inside loops; complexity unchanged. | [main] Call to `func_9` not inside loops; complexity unchanged. | [bg_code_1] Function not found; treated as const wrapper (no additional multiplier).",
+    "per_step": [
+      {
+        "level": 3,
+        "function": "MPI_Reduce",
+        "detail": "full_function",
+        "multiplier": "const",
+        "callee_complexity": "const",
+        "combined": "constant",
+        "explanation": "Function `MPI_Reduce` not found; treated as const."
+      },
+      {
+        "level": 2,
+        "function": "func_9",
+        "detail": "call_not_in_loop(func_9->MPI_Reduce)",
+        "multiplier": "const",
+        "callee_complexity": "constant",
+        "combined": "constant",
+        "explanation": "Callsite not enclosed by loops; rule says do not multiply."
+      },
+      {
+        "level": 1,
+        "function": "main",
+        "detail": "call_not_in_loop(main->func_9)",
+        "multiplier": "const",
+        "callee_complexity": "constant",
+        "combined": "constant",
+        "explanation": "Callsite not enclosed by loops; rule says do not multiply."
+      },
+      {
+        "level": 0,
+        "function": "bg_code_1",
+        "detail": "missing_function(bg_code_1)",
+        "multiplier": "const",
+        "callee_complexity": "constant",
+        "combined": "constant",
+        "explanation": "Caller function not found; cannot locate callsite; treated as const wrapper."
+      }
+    ]
+  },
+  {
+    "index": 35,
+    "call_path": "bg_code_1->main->func_10(int, int, int)",
+    "original_complexity": "n^(1)",
+    "predicted_complexity": "p^(1) * log2(p)^(1)",
+    "explanation": "[func_10] The function uses MPI_Reduce which has a time complexity of O(p * log2(p)). The loop runs for n/2 iterations which is a constant time complexity. | [main] Call to `func_10` not inside loops; complexity unchanged. | [bg_code_1] Function not found; treated as const wrapper (no additional multiplier).",
+    "per_step": [
+      {
+        "level": 2,
+        "function": "func_10",
+        "detail": "full_function",
+        "multiplier": "const",
+        "callee_complexity": "const",
+        "combined": "p^(1) * log2(p)^(1)",
+        "explanation": "The function uses MPI_Reduce which has a time complexity of O(p * log2(p)). The loop runs for n/2 iterations which is a constant time complexity."
+      },
+      {
+        "level": 1,
+        "function": "main",
+        "detail": "call_not_in_loop(main->func_10)",
+        "multiplier": "const",
+        "callee_complexity": "p^(1) * log2(p)^(1)",
+        "combined": "p^(1) * log2(p)^(1)",
+        "explanation": "Callsite not enclosed by loops; rule says do not multiply."
+      },
+      {
+        "level": 0,
+        "function": "bg_code_1",
+        "detail": "missing_function(bg_code_1)",
+        "multiplier": "const",
+        "callee_complexity": "p^(1) * log2(p)^(1)",
+        "combined": "p^(1) * log2(p)^(1)",
+        "explanation": "Caller function not found; cannot locate callsite; treated as const wrapper."
+      }
+    ]
+  },
+  {
+    "index": 36,
+    "call_path": "bg_code_1->main->func_10(int, int, int)->MPI_Reduce",
+    "original_complexity": "constant",
+    "predicted_complexity": "constant",
+    "explanation": "[MPI_Reduce] Function `MPI_Reduce` not found; treated as const. | [func_10] Call to `MPI_Reduce` not inside loops; complexity unchanged. | [main] Call to `func_10` not inside loops; complexity unchanged. | [bg_code_1] Function not found; treated as const wrapper (no additional multiplier).",
+    "per_step": [
+      {
+        "level": 3,
+        "function": "MPI_Reduce",
+        "detail": "full_function",
+        "multiplier": "const",
+        "callee_complexity": "const",
+        "combined": "constant",
+        "explanation": "Function `MPI_Reduce` not found; treated as const."
+      },
+      {
+        "level": 2,
+        "function": "func_10",
+        "detail": "call_not_in_loop(func_10->MPI_Reduce)",
+        "multiplier": "const",
+        "callee_complexity": "constant",
+        "combined": "constant",
+        "explanation": "Callsite not enclosed by loops; rule says do not multiply."
+      },
+      {
+        "level": 1,
+        "function": "main",
+        "detail": "call_not_in_loop(main->func_10)",
+        "multiplier": "const",
+        "callee_complexity": "constant",
+        "combined": "constant",
+        "explanation": "Callsite not enclosed by loops; rule says do not multiply."
+      },
+      {
+        "level": 0,
+        "function": "bg_code_1",
+        "detail": "missing_function(bg_code_1)",
+        "multiplier": "const",
+        "callee_complexity": "constant",
+        "combined": "constant",
+        "explanation": "Caller function not found; cannot locate callsite; treated as const wrapper."
+      }
+    ]
+  },
+  {
+    "index": 37,
+    "call_path": "bg_code_1->main->MPI_Finalize",
+    "original_complexity": "n^(4/5) + log2(p)^(1) * n^(4/5)",
+    "predicted_complexity": "constant",
+    "explanation": "[MPI_Finalize] Function `MPI_Finalize` not found; treated as const. | [main] Call to `MPI_Finalize` not inside loops; complexity unchanged. | [bg_code_1] Function not found; treated as const wrapper (no additional multiplier).",
+    "per_step": [
+      {
+        "level": 2,
+        "function": "MPI_Finalize",
+        "detail": "full_function",
+        "multiplier": "const",
+        "callee_complexity": "const",
+        "combined": "constant",
+        "explanation": "Function `MPI_Finalize` not found; treated as const."
+      },
+      {
+        "level": 1,
+        "function": "main",
+        "detail": "call_not_in_loop(main->MPI_Finalize)",
+        "multiplier": "const",
+        "callee_complexity": "constant",
+        "combined": "constant",
+        "explanation": "Callsite not enclosed by loops; rule says do not multiply."
+      },
+      {
+        "level": 0,
+        "function": "bg_code_1",
+        "detail": "missing_function(bg_code_1)",
+        "multiplier": "const",
+        "callee_complexity": "constant",
+        "combined": "constant",
+        "explanation": "Caller function not found; cannot locate callsite; treated as const wrapper."
+      }
+    ]
+  }
+]

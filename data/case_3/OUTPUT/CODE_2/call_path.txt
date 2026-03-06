@@ -1,0 +1,38 @@
+bg_code_2
+bg_code_2->main
+bg_code_2->main->MPI_Init
+bg_code_2->main->MPI_Comm_rank
+bg_code_2->main->MPI_Comm_size
+bg_code_2->main->MPI_Bcast
+bg_code_2->main->func_1(int, int, int)
+bg_code_2->main->func_1(int, int, int)->MPI_Sendrecv
+bg_code_2->main->func_1(int, int, int)->MPI_Allreduce
+bg_code_2->main->func_2(int, int, int)
+bg_code_2->main->func_2(int, int, int)->MPI_Sendrecv
+bg_code_2->main->func_2(int, int, int)->MPI_Reduce
+bg_code_2->main->func_3(int, int, int)
+bg_code_2->main->func_3(int, int, int)->MPI_Allreduce
+bg_code_2->main->func_4(int, int, int)
+bg_code_2->main->func_4(int, int, int)->MPI_Allreduce
+bg_code_2->main->func_5(int, int, int)
+bg_code_2->main->func_5(int, int, int)->MPI_Allreduce
+bg_code_2->main->func_6(int, int, int)
+bg_code_2->main->func_6(int, int, int)->MPI_Allreduce
+bg_code_2->main->func_7(int, int, int)
+bg_code_2->main->func_7(int, int, int)->MPI_Allreduce
+bg_code_2->main->func_8(int, int, int)
+bg_code_2->main->func_8(int, int, int)->func_8(int, int, int)::$_0::operator()(int) const
+bg_code_2->main->func_8(int, int, int)->MPI_Allreduce
+bg_code_2->main->func_9(int, int, int)
+bg_code_2->main->func_9(int, int, int)->MPI_Allreduce
+bg_code_2->main->func_10(int, int, int)
+bg_code_2->main->func_10(int, int, int)->MPI_Dims_create
+bg_code_2->main->func_10(int, int, int)->MPI_Cart_create
+bg_code_2->main->func_10(int, int, int)->MPI_Cart_shift
+bg_code_2->main->func_10(int, int, int)->MPI_Neighbor_alltoall
+bg_code_2->main->func_10(int, int, int)->MPI_Reduce
+bg_code_2->main->func_10(int, int, int)->MPI_Comm_free
+bg_code_2->main->func_11(int, int, int)
+bg_code_2->main->func_12(int, int, int)
+bg_code_2->main->func_13(int, int, int)
+bg_code_2->main->MPI_Finalize
